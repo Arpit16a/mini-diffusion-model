@@ -4,13 +4,18 @@ A step-by-step implementation of a **Diffusion-based Generative Model** built co
 
 ---
 
-## 📂 Project Structure
+[![Open In Colab](https://colab.research.google.com/assets/colab-badge.svg)](https://colab.research.google.com/drive/1p9KGglD2t3sCYcG9UMFmpOi8HZo5i1QM?usp=sharing)
 
+---
+
+## 📂 Project Structure
+```
 Mini_Diffusion_Model/
 │── notebooks/
 │── src/
 │── requirements.txt
 │── README.md
+```
 
 ---
 
@@ -40,16 +45,6 @@ This project implements a simplified version of a **Denoising Diffusion Probabil
 * Torchvision
 * Matplotlib
 * Google Colab
-
----
-
-## 📂 Project Structure
-
-```
-Mini_Diffusion_Model/
-│── Mini_Diffusion_Model.ipynb
-│── README.md
-```
 
 ---
 
